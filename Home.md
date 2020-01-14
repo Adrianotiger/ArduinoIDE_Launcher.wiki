@@ -3,4 +3,4 @@ Once you can start the Arduino with custom preferences, you have more options to
 
 - [How to save your custom "preferences.txt"](https://github.com/Adrianotiger/ArduinoIDE_Launcher/wiki/How-to-save-your-custom-%22preferences.txt%22)
 - [How to set just a simple preferences, without another file in your sketch](https://github.com/Adrianotiger/ArduinoIDE_Launcher/wiki/How-to-set-just-a-simple-preferences,-without-another-file-in-your-sketch)
-- How to start Arduino with your custom libraries
+- [How to start Arduino with your custom libraries](https://github.com/Adrianotiger/ArduinoIDE_Launcher/wiki/How-to-start-Arduino-with-your-custom-libraries)
