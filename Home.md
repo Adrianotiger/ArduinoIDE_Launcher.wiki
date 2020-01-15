@@ -6,4 +6,4 @@ Once you can start the Arduino with custom preferences, you have more options to
 - [How to start Arduino with your custom libraries](https://github.com/Adrianotiger/ArduinoIDE_Launcher/wiki/How-to-start-Arduino-with-your-custom-libraries)
 
 Removing or replacing some preferences will speed up the starting process:
- - [starts 3 time faster]()
+ - [starts 3 time faster](https://github.com/Adrianotiger/ArduinoIDE_Launcher/wiki/starts-3-time-faster)
